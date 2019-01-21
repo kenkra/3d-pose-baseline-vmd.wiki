@@ -11,7 +11,7 @@
 ***
 ### Baselineデータ変換 
 ※精度に影響する処理のみ記載、ファイル処理等は含まず
-![baseline ver010a_](https://user-images.githubusercontent.com/23007499/51498898-9a143580-1e0b-11e9-90ee-b59faee8f4ad.png)
+![baseline ver010a_](https://user-images.githubusercontent.com/23007499/51499155-7dc4c880-1e0c-11e9-8490-962555a85e1e.png)
 
 1. confidenceが低い推定は誤認識が多いため使用しない。confidence < 0.3除去
 2. 部位が隠れているなどでOpenposeが検出できなかった時間は線形で補間する
