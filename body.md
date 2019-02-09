@@ -1,4 +1,4 @@
-### COCO
+### COCO(OpenPose)
 
 |index|Name|
 |---|---|
@@ -21,7 +21,7 @@
 |16|REar|
 |17|LEar|
 
-### H36
+### H36M (Baseline)
 
 |H36_idx|pos_idx|Name|
 |---|---|---|
