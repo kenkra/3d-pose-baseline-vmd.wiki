@@ -1,5 +1,5 @@
 ### COCO(OpenPose)
-[OpenPose Output Format](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/output.md){:target="_blank"}
+[OpenPose Output Format](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/output.md)
 
 |index|Name|
 |---|---|
