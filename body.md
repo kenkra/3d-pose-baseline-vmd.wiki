@@ -1,9 +1,9 @@
 ### COCO(OpenPose)
 [OpenPose Output Format](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/output.md)
 
-|index|Name|
-|---|---|
-|0|Nose|
+|index|Name|x|y|z|
+|---|---|---|---|---|
+|0|Nose|0|0|0
 |1|Neck|
 |2|RShoulder|
 |3|RElbow|
